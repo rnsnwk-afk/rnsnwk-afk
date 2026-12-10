@@ -1,10 +1,12 @@
 <div align="center">
 
-# Привет! Я делаю Telegram-ботов 👋
+# Привет! Я severom, делаю Telegram-ботов 👋
 
 **Python · aiogram 3 · Telegram Mini Apps · Telegram Stars · SQLite · aiohttp**
 
 Боты под ключ: оплата, подписки, Mini App, админка, антиспам, интеграции с внешними API.
+
+[![Telegram](https://img.shields.io/badge/Написать_в_Telegram-@cunemu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cunemu)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
@@ -73,3 +75,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
 | 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto |
 | 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
+
+## 📬 Заказать бота
+
+Пишите в Telegram: **[@cunemu](https://t.me/cunemu)**. Обсудим задачу, сроки и стоимость.
