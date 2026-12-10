@@ -21,7 +21,7 @@
 ### [Bubble VPN](https://github.com/rnsnwk-afk/bubble-vpn-bot)
 VPN-сервис в Telegram: подписки за Stars, Mini App с плавными анимациями, выдача ключей VLESS.
 
-▶️ Живое демо: [@TrackerCunemu_bot](https://t.me/TrackerCunemu_bot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vpn-bot)
+▶️ Живое демо: [@BubbleVpnAppBot](https://t.me/BubbleVpnAppBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vpn-bot)
 
 <a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vpn-bot/main/docs/screens.png" width="100%" alt="Bubble VPN"></a>
 
@@ -50,7 +50,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><b>Bubble Pass</b></a><br><sub>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</sub><br>▶️ <a href="https://t.me/LasryAccs_bot">@LasryAccs_bot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><b>Bubble Pass</b></a><br><sub>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</sub><br>▶️ <a href="https://t.me/BubblePassBot">@BubblePassBot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="100%"></a></td>
 <td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><b>Bubble AI</b></a><br><sub>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</sub><br>▶️ <a href="https://t.me/BubbleAiChatBot">@BubbleAiChatBot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-ai-bot/main/docs/chat.png" width="100%"></a></td>
 <td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><b>Guard</b></a><br><sub>Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.</sub><br>▶️ <a href="https://t.me/GroupGuardDemo1730bot">@GroupGuardDemo1730bot</a><br><br><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/guard-antispam-bot/main/docs/chat.png" width="100%"></a></td>
 </tr>
