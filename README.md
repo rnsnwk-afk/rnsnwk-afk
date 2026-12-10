@@ -14,25 +14,35 @@
 
 </div>
 
+Все боты ниже **работают прямо сейчас**: нажми на @username и попробуй. Оплата в демо-режиме, деньги не списываются.
+
 ## ✨ Боты с Mini App
 
 ### [Bubble VPN](https://github.com/rnsnwk-afk/bubble-vpn-bot)
 VPN-сервис в Telegram: подписки за Stars, Mini App с плавными анимациями, выдача ключей VLESS.
+
+▶️ Живое демо: [@TrackerCunemu_bot](https://t.me/TrackerCunemu_bot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vpn-bot)
 
 <a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vpn-bot/main/docs/screens.png" width="100%" alt="Bubble VPN"></a>
 
 ### [Bubble Drive](https://github.com/rnsnwk-afk/bubble-drive-bot)
 Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.
 
+▶️ Живое демо: [@TonLeaseBot](https://t.me/TonLeaseBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-drive-bot)
+
 <a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-drive-bot/main/docs/screens.png" width="100%" alt="Bubble Drive"></a>
 
 ### [Bubble VPS](https://github.com/rnsnwk-afk/bubble-vps-bot)
 Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.
 
+▶️ Живое демо: [@BubbleVpsRentBot](https://t.me/BubbleVpsRentBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vps-bot)
+
 <a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vps-bot/main/docs/screens.png" width="100%" alt="Bubble VPS"></a>
 
 ### [Bubble Nick](https://github.com/rnsnwk-afk/bubble-nick-bot)
 Поиск свободных красивых юзернеймов: 5–6 символов, маски, слежка, рефералы и Mini App.
+
+▶️ Живое демо: [@BubbleNickBot](https://t.me/BubbleNickBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-nick-bot)
 
 <a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-nick-bot/main/docs/screens.png" width="100%" alt="Bubble Nick"></a>
 
@@ -40,17 +50,17 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><b>Bubble Pass</b></a><br><sub>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</sub><br><br><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><b>Bubble AI</b></a><br><sub>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</sub><br><br><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-ai-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><b>Guard</b></a><br><sub>Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.</sub><br><br><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/guard-antispam-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><b>Bubble Pass</b></a><br><sub>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</sub><br>▶️ <a href="https://t.me/LasryAccs_bot">@LasryAccs_bot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><b>Bubble AI</b></a><br><sub>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</sub><br>▶️ <a href="https://t.me/BubbleAiChatBot">@BubbleAiChatBot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-ai-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><b>Guard</b></a><br><sub>Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.</sub><br>▶️ <a href="https://t.me/GroupGuardDemo1730bot">@GroupGuardDemo1730bot</a><br><br><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/guard-antispam-bot/main/docs/chat.png" width="100%"></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><b>Barber Book</b></a><br><sub>Онлайн-запись в барбершоп или салон: услуги, мастера, свободные слоты, напоминания.</sub><br><br><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/barber-booking-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><b>StarDrop</b></a><br><sub>Автопродажа звёзд Telegram через Fragment: оплата СБП и CryptoBot, доставка за 1–2 минуты.</sub><br><br><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/stardrop-stars-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/nova-store-bot"><b>Nova Store</b></a><br><sub>Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.</sub><br><br><a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/nova-store-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><b>Barber Book</b></a><br><sub>Онлайн-запись в барбершоп или салон: услуги, мастера, свободные слоты, напоминания.</sub><br>▶️ <a href="https://t.me/BarberBookDemo7807bot">@BarberBookDemo7807bot</a><br><br><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/barber-booking-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><b>StarDrop</b></a><br><sub>Автопродажа звёзд Telegram через Fragment: оплата СБП и CryptoBot, доставка за 1–2 минуты.</sub><br>▶️ <a href="https://t.me/StarDropDemo3770bot">@StarDropDemo3770bot</a><br><br><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/stardrop-stars-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/nova-store-bot"><b>Nova Store</b></a><br><sub>Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.</sub><br>▶️ <a href="https://t.me/NovaStoreDemo4144bot">@NovaStoreDemo4144bot</a><br><br><a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/nova-store-bot/main/docs/chat.png" width="100%"></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/username-arena-bot"><b>Username Arena</b></a><br><sub>Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.</sub><br><br><a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/username-arena-bot/main/docs/chat.png" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/username-arena-bot"><b>Username Arena</b></a><br><sub>Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.</sub><br>▶️ <a href="https://t.me/UsernameArena6653bot">@UsernameArena6653bot</a><br><br><a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/username-arena-bot/main/docs/chat.png" width="100%"></a></td>
 </tr>
 </table>
 
@@ -62,4 +72,4 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | 📱 **Mini App** | интерфейс внутри Telegram, авторизация по initData, плавные анимации |
 | 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
 | 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto |
-| 🧪 **Тесты** | unit-тесты на логику и API, превью экранов в headless-браузере |
+| 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
