@@ -71,7 +71,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 
 ## 🗂 Другие проекты
 
-### 🛒 Магазины и сделки
+### 🛒 Магазины и продажи
 
 | Проект | Что делает |
 |---|---|
@@ -79,7 +79,6 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | [**channel-shop-bot**](https://github.com/rnsnwk-afk/channel-shop-bot)  | Магазин в одном посте канала: каталог, остатки и кнопки «Купить» |
 | [**gifts-market-bot**](https://github.com/rnsnwk-afk/gifts-market-bot)  ✅ тесты | Маркет подарков Telegram с конструктором управляемых ботов |
 | [**ton-lease-bot**](https://github.com/rnsnwk-afk/ton-lease-bot)  ✅ тесты | Каталог аренды подарков, юзернеймов и номеров Telegram через внешний API |
-| [**midas-p2p-bot**](https://github.com/rnsnwk-afk/midas-p2p-bot)  ✅ тесты | P2P-бот на трёх языках (RU/EN/CN) с Mini App для сделок |
 
 ### 🎁 NFT и подарки Telegram
 
@@ -90,13 +89,12 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | [**nft-profile-scanner**](https://github.com/rnsnwk-afk/nft-profile-scanner)  | Сканер NFT-подарков в профилях Telegram |
 | [**portals-flip-bot**](https://github.com/rnsnwk-afk/portals-flip-bot)  | Следит за новыми лотами NFT-подарков на Portals и присылает выгодные в личку |
 
-### 📣 Каналы, сообщества и команды
+### 📣 Каналы и сообщества
 
 | Проект | Что делает |
 |---|---|
 | [**channel-post-bot**](https://github.com/rnsnwk-afk/channel-post-bot)  | Постинг в канал: фото и 4 вопроса, бот оформляет и публикует пост |
 | [**plugin-poster-bot**](https://github.com/rnsnwk-afk/plugin-poster-bot)  | Оформляет посты о плагинах для канала прямо из файла плагина |
-| [**discord-team-bot**](https://github.com/rnsnwk-afk/discord-team-bot) `Discord` ✅ тесты | Discord-бот для команды: автоматизация сервера и реферальная система в USDT |
 | [**hood-viewer-bot**](https://github.com/rnsnwk-afk/hood-viewer-bot)  ✅ тесты | Кабинет зрителя Hood: награды, экономика и выплаты, работает с телефона через Termux |
 | [**payout-requests-bot**](https://github.com/rnsnwk-afk/payout-requests-bot)  ✅ тесты | Заявки на выплату: сумма и видео от исполнителя, решение админа в один клик |
 | [**hard-mute-business-bot**](https://github.com/rnsnwk-afk/hard-mute-business-bot)  | Мут собеседника в личке через Telegram Business: сообщения удаляются у обоих |
@@ -123,7 +121,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | 💳 **Оплата** | Telegram Stars, СБП, CryptoBot, подписки и продления |
 | 📱 **Mini App** | интерфейс внутри Telegram, авторизация по initData, плавные анимации |
 | 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
-| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT, Discord |
+| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT |
 | 📦 **Не только боты** | кошелёк на Rust, Android-приложение без Gradle, сайт на Next.js |
 | 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
 
