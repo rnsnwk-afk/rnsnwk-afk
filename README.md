@@ -12,6 +12,9 @@
 ![aiogram](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
 ![Mini Apps](https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?logo=telegram&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
 </div>
@@ -66,6 +69,53 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 </tr>
 </table>
 
+## 🗂 Другие проекты
+
+### 🛒 Магазины и сделки
+
+| Проект | Что делает |
+|---|---|
+| [**fiz-shop-bot**](https://github.com/rnsnwk-afk/fiz-shop-bot)  | Telegram-магазин: каталог, покупка и выдача, баланс, рефералы |
+| [**channel-shop-bot**](https://github.com/rnsnwk-afk/channel-shop-bot)  | Магазин в одном посте канала: каталог, остатки и кнопки «Купить» |
+| [**gifts-market-bot**](https://github.com/rnsnwk-afk/gifts-market-bot)  ✅ тесты | Маркет подарков Telegram с конструктором управляемых ботов |
+| [**ton-lease-bot**](https://github.com/rnsnwk-afk/ton-lease-bot)  ✅ тесты | Каталог аренды подарков, юзернеймов и номеров Telegram через внешний API |
+| [**midas-p2p-bot**](https://github.com/rnsnwk-afk/midas-p2p-bot)  ✅ тесты | P2P-бот на трёх языках (RU/EN/CN) с Mini App для сделок |
+
+### 🎁 NFT и подарки Telegram
+
+| Проект | Что делает |
+|---|---|
+| [**gifts-search-miniapp**](https://github.com/rnsnwk-afk/gifts-search-miniapp)  ✅ тесты | MAIN · GIFTS: Mini App для поиска коллекционных подарков Telegram |
+| [**nft-gift-tracker**](https://github.com/rnsnwk-afk/nft-gift-tracker)  | Трекер новых лотов коллекционных подарков Telegram через MTProto |
+| [**nft-profile-scanner**](https://github.com/rnsnwk-afk/nft-profile-scanner)  | Сканер NFT-подарков в профилях Telegram |
+| [**portals-flip-bot**](https://github.com/rnsnwk-afk/portals-flip-bot)  | Следит за новыми лотами NFT-подарков на Portals и присылает выгодные в личку |
+
+### 📣 Каналы, сообщества и команды
+
+| Проект | Что делает |
+|---|---|
+| [**channel-post-bot**](https://github.com/rnsnwk-afk/channel-post-bot)  | Постинг в канал: фото и 4 вопроса, бот оформляет и публикует пост |
+| [**plugin-poster-bot**](https://github.com/rnsnwk-afk/plugin-poster-bot)  | Оформляет посты о плагинах для канала прямо из файла плагина |
+| [**discord-team-bot**](https://github.com/rnsnwk-afk/discord-team-bot) `Discord` ✅ тесты | Discord-бот для команды: автоматизация сервера и реферальная система в USDT |
+| [**hood-viewer-bot**](https://github.com/rnsnwk-afk/hood-viewer-bot)  ✅ тесты | Кабинет зрителя Hood: награды, экономика и выплаты, работает с телефона через Termux |
+| [**payout-requests-bot**](https://github.com/rnsnwk-afk/payout-requests-bot)  ✅ тесты | Заявки на выплату: сумма и видео от исполнителя, решение админа в один клик |
+| [**hard-mute-business-bot**](https://github.com/rnsnwk-afk/hard-mute-business-bot)  | Мут собеседника в личке через Telegram Business: сообщения удаляются у обоих |
+
+### 💰 Финансы и аналитика
+
+| Проект | Что делает |
+|---|---|
+| [**gram-wallet-bot**](https://github.com/rnsnwk-afk/gram-wallet-bot) `Rust` | Кошелёк GRAM и USDT (TON) в Telegram на Rust с Mini App |
+| [**drophawk-price-tracker**](https://github.com/rnsnwk-afk/drophawk-price-tracker)  | Бот-уведомления, когда цена крипты или NFT пересекает твой порог |
+| [**lzt-market-autotrader**](https://github.com/rnsnwk-afk/lzt-market-autotrader)  ✅ тесты | Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию) |
+
+### 📱 Приложения и сайты
+
+| Проект | Что делает |
+|---|---|
+| [**raspisanie-app**](https://github.com/rnsnwk-afk/raspisanie-app) `Java · Android` | Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка |
+| [**portfolio-terminal-site**](https://github.com/rnsnwk-afk/portfolio-terminal-site) `Next.js` | Сайт-портфолио в стиле интерактивного терминала (Next.js) |
+
 ## 🛠 Что умею
 
 | | |
@@ -73,7 +123,8 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | 💳 **Оплата** | Telegram Stars, СБП, CryptoBot, подписки и продления |
 | 📱 **Mini App** | интерфейс внутри Telegram, авторизация по initData, плавные анимации |
 | 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
-| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto |
+| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT, Discord |
+| 📦 **Не только боты** | кошелёк на Rust, Android-приложение без Gradle, сайт на Next.js |
 | 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
 
 ## 📬 Заказать бота
