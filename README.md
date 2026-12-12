@@ -30,7 +30,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 ### [Bubble Drive](https://github.com/rnsnwk-afk/bubble-drive-bot)
 Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.
 
-▶️ Живое демо: [@TonLeaseBot](https://t.me/TonLeaseBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-drive-bot)
+▶️ Живое демо: [@BubbleDriveBot](https://t.me/BubbleDriveBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-drive-bot)
 
 <a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-drive-bot/main/docs/screens.png" width="100%" alt="Bubble Drive"></a>
 
