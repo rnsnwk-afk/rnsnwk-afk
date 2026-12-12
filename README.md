@@ -94,6 +94,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | Проект | Что делает |
 |---|---|
 | [**channel-post-bot**](https://github.com/rnsnwk-afk/channel-post-bot)  | Постинг в канал: фото и 4 вопроса, бот оформляет и публикует пост |
+| [**discord-team-bot**](https://github.com/rnsnwk-afk/discord-team-bot) `Discord` ✅ тесты | Discord-бот для команды: автоматизация сервера и реферальная система в USDT |
 | [**plugin-poster-bot**](https://github.com/rnsnwk-afk/plugin-poster-bot)  | Оформляет посты о плагинах для канала прямо из файла плагина |
 | [**hood-viewer-bot**](https://github.com/rnsnwk-afk/hood-viewer-bot)  ✅ тесты | Кабинет зрителя Hood: награды, экономика и выплаты, работает с телефона через Termux |
 | [**payout-requests-bot**](https://github.com/rnsnwk-afk/payout-requests-bot)  ✅ тесты | Заявки на выплату: сумма и видео от исполнителя, решение админа в один клик |
@@ -121,7 +122,7 @@ VPN-сервис в Telegram: подписки за Stars, Mini App с плав�
 | 💳 **Оплата** | Telegram Stars, СБП, CryptoBot, подписки и продления |
 | 📱 **Mini App** | интерфейс внутри Telegram, авторизация по initData, плавные анимации |
 | 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
-| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT |
+| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT, Discord |
 | 📦 **Не только боты** | кошелёк на Rust, Android-приложение без Gradle, сайт на Next.js |
 | 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
 
