@@ -92,7 +92,7 @@ h3{font-size:22px;font-weight:615;letter-spacing:-.038em}
 .show .phone{position:absolute;inset:26% 7% auto auto;width:26%;border-radius:23px;transform:rotate(5deg);outline:1px solid #fff3}
 .show:hover .desktop{transform:translateY(-15px) rotate(-1deg)}
 .show:hover .phone{transform:translateY(-10px) rotate(2deg)}
-.phones{display:flex;width:106%;gap:3%;position:absolute;top:15%;transform:rotate(-7deg);left:-2%}
+.phones{display:flex;width:98%;gap:3%;position:absolute;top:15%;transform:rotate(-7deg);left:5%}
 .phones span{flex:0 0 30%;aspect-ratio:410/864;overflow:hidden;border-radius:22px}
 .phones span:nth-child(2){transform:translateY(-24px)}
 .phones img{max-width:none;width:434.146%;transform:translate(calc(-1.57% - var(--n)*24.607%),-3.04%)}
@@ -265,7 +265,7 @@ footer .symbol{width:17px;height:17px}
  .history,.resources{grid-template-columns:1fr}
  .show .desktop{width:130%;top:18%}
  .show .phone{width:35%;top:42%}
- .phones{width:145%}
+ .phones{width:119%}
  .conversation{width:84%;left:5%}
  .summary .actions{gap:13px}
  .steps h3{font-size:19px}
