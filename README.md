@@ -9,6 +9,21 @@
   <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
+  <img src="https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white" alt="aiohttp">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Telegram-Mini_Apps-26A5E4?logo=telegram&logoColor=white" alt="Telegram Mini Apps">
+  <img src="https://img.shields.io/badge/Telegram_Stars-F5B700?logo=telegram&logoColor=white" alt="Telegram Stars">
+  <img src="https://img.shields.io/badge/TON-0098EA?logo=ton&logoColor=white" alt="TON">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
 Делаю ботов и Mini Apps для Telegram. Подключаю платежи, подписки и внешние сервисы. Разрабатываю кабинеты для пользователей и панели управления для команд.
 
 <p align="center"><a href="#mini">Mini Apps</a> · <a href="#bots">Чат-боты</a> · <a href="#web">Сайты</a> · <a href="#more">Каталог</a></p>
@@ -211,20 +226,6 @@
 <a href="https://github.com/rnsnwk-afk/lzt-market-autotrader"><img src="docs/readme/bars.svg" width="40" alt="" align="absmiddle"><strong>LZT AutoTrader AI</strong></a><br>Исследование рынка Lolzteam Market.
 
 ## Стек и интеграции
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
-  <img src="https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white" alt="aiohttp">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Telegram-Mini_Apps-26A5E4?logo=telegram&logoColor=white" alt="Telegram Mini Apps">
-  <img src="https://img.shields.io/badge/Telegram_Stars-F5B700?logo=telegram&logoColor=white" alt="Telegram Stars">
-  <img src="https://img.shields.io/badge/TON-0098EA?logo=ton&logoColor=white" alt="TON">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
-</p>
 
 - **Боты и веб** — Python, aiogram 3, aiohttp, JavaScript, Next.js, Rust и SQLite.
 - **Оплата и подписки** — Telegram Stars, СБП, CryptoBot, Fragment, TON и USDT.
