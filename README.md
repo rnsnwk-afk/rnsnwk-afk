@@ -1,131 +1,226 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="severom — Telegram-боты и Mini Apps">
+  </picture>
+</p>
 
-# Привет! Я severom, делаю Telegram-ботов 👋
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
 
-**Python · aiogram 3 · Telegram Mini Apps · Telegram Stars · SQLite · aiohttp**
+Делаю ботов и Mini Apps для Telegram. Подключаю платежи, подписки и внешние сервисы. Разрабатываю кабинеты для пользователей и панели управления для команд.
 
-Боты под ключ: оплата, подписки, Mini App, админка, антиспам, интеграции с внешними API.
+<p align="center"><a href="#mini">Mini Apps</a> · <a href="#bots">Чат-боты</a> · <a href="#web">Сайты</a> · <a href="#more">Каталог</a></p>
 
-[![Telegram](https://img.shields.io/badge/Написать_в_Telegram-@cunemu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cunemu)
+<a id="mini"></a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![Mini Apps](https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?logo=telegram&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+## Mini Apps
 
-</div>
+<p align="center"><a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="docs/readme/vpn.png" width="23%" alt="Bubble vpn"></a> <a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="docs/readme/drive.png" width="23%" alt="Bubble drive"></a> <a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="docs/readme/vps.png" width="23%" alt="Bubble vps"></a> <a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="docs/readme/nick.png" width="23%" alt="Bubble nick"></a></p>
 
-Все боты ниже **работают прямо сейчас**: нажми на @username и попробуй. Оплата в демо-режиме, деньги не списываются.
+Демо открываются в Telegram. В демонстрационном режиме оплата проходит без списания денег.
 
-## ✨ Боты с Mini App
+<a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="docs/readme/shield.svg" width="40" alt="" align="absmiddle"><strong>Bubble VPN</strong></a><br>Ключи VLESS и оплата подписки через Stars.
 
-### [Bubble VPN](https://github.com/rnsnwk-afk/bubble-vpn-bot)
-VPN-сервис в Telegram: подписки за Stars, Mini App с плавными анимациями, выдача ключей VLESS.
+<a href="https://t.me/BubbleVpnAppBot"><img src="docs/readme/demo-mint.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-▶️ Живое демо: [@BubbleVpnAppBot](https://t.me/BubbleVpnAppBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vpn-bot)
+<details>
+<summary>Экраны Mini App</summary>
 
-<a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vpn-bot/main/docs/screens.png" width="100%" alt="Bubble VPN"></a>
+<a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vpn-bot/main/docs/screens.png" width="100%" alt="Bubble VPN в Telegram"></a>
 
-### [Bubble Drive](https://github.com/rnsnwk-afk/bubble-drive-bot)
-Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.
+</details>
 
-▶️ Живое демо: [@BubbleDriveBot](https://t.me/BubbleDriveBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-drive-bot)
+<a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="docs/readme/folder.svg" width="40" alt="" align="absmiddle"><strong>Bubble Drive</strong></a><br>Хранилище с поиском и общими ссылками.
 
-<a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-drive-bot/main/docs/screens.png" width="100%" alt="Bubble Drive"></a>
+<a href="https://t.me/BubbleDriveBot"><img src="docs/readme/demo-sky.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-### [Bubble VPS](https://github.com/rnsnwk-afk/bubble-vps-bot)
-Аренда VPS прямо в Telegram через Timeweb Cloud API: заказ, управление сервером, продление.
+<details>
+<summary>Экраны Mini App</summary>
 
-▶️ Живое демо: [@BubbleVpsRentBot](https://t.me/BubbleVpsRentBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-vps-bot)
+<a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-drive-bot/main/docs/screens.png" width="100%" alt="Bubble Drive в Telegram"></a>
 
-<a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vps-bot/main/docs/screens.png" width="100%" alt="Bubble VPS"></a>
+</details>
 
-### [Bubble Nick](https://github.com/rnsnwk-afk/bubble-nick-bot)
-Поиск свободных красивых юзернеймов: 5–6 символов, маски, слежка, рефералы и Mini App.
+<a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="docs/readme/server.svg" width="40" alt="" align="absmiddle"><strong>Bubble VPS</strong></a><br>Аренда, управление и продление VPS.
 
-▶️ Живое демо: [@BubbleNickBot](https://t.me/BubbleNickBot) · 📦 [код](https://github.com/rnsnwk-afk/bubble-nick-bot)
+<a href="https://t.me/BubbleVpsRentBot"><img src="docs/readme/demo-blue.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-<a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-nick-bot/main/docs/screens.png" width="100%" alt="Bubble Nick"></a>
+<details>
+<summary>Экраны Mini App</summary>
 
-## 💬 Чат-боты
+<a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-vps-bot/main/docs/screens.png" width="100%" alt="Bubble VPS в Telegram"></a>
 
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><b>Bubble Pass</b></a><br><sub>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</sub><br>▶️ <a href="https://t.me/BubblePassBot">@BubblePassBot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><b>Bubble AI</b></a><br><sub>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</sub><br>▶️ <a href="https://t.me/BubbleAiChatBot">@BubbleAiChatBot</a><br><br><a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-ai-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><b>Guard</b></a><br><sub>Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.</sub><br>▶️ <a href="https://t.me/GroupGuardDemo1730bot">@GroupGuardDemo1730bot</a><br><br><a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/guard-antispam-bot/main/docs/chat.png" width="100%"></a></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><b>Barber Book</b></a><br><sub>Онлайн-запись в барбершоп или салон: услуги, мастера, свободные слоты, напоминания.</sub><br>▶️ <a href="https://t.me/BarberBookDemo7807bot">@BarberBookDemo7807bot</a><br><br><a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/barber-booking-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><b>StarDrop</b></a><br><sub>Автопродажа звёзд Telegram через Fragment: оплата СБП и CryptoBot, доставка за 1–2 минуты.</sub><br>▶️ <a href="https://t.me/StarDropDemo3770bot">@StarDropDemo3770bot</a><br><br><a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/stardrop-stars-bot/main/docs/chat.png" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/nova-store-bot"><b>Nova Store</b></a><br><sub>Магазин цифровых товаров: каталог, корзина, автовыдача, оплата Stars и СБП.</sub><br>▶️ <a href="https://t.me/NovaStoreDemo4144bot">@NovaStoreDemo4144bot</a><br><br><a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/nova-store-bot/main/docs/chat.png" width="100%"></a></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/rnsnwk-afk/username-arena-bot"><b>Username Arena</b></a><br><sub>Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.</sub><br>▶️ <a href="https://t.me/UsernameArena6653bot">@UsernameArena6653bot</a><br><br><a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/username-arena-bot/main/docs/chat.png" width="100%"></a></td>
-</tr>
-</table>
+</details>
 
-## 🗂 Другие проекты
+<a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="docs/readme/tag.svg" width="40" alt="" align="absmiddle"><strong>Bubble Nick</strong></a><br>Маски, подбор коротких имён и отслеживание.
 
-### 🛒 Магазины и продажи
+<a href="https://t.me/BubbleNickBot"><img src="docs/readme/demo-peach.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-| Проект | Что делает |
-|---|---|
-| [**fiz-shop-bot**](https://github.com/rnsnwk-afk/fiz-shop-bot)  | Telegram-магазин: каталог, покупка и выдача, баланс, рефералы |
-| [**channel-shop-bot**](https://github.com/rnsnwk-afk/channel-shop-bot)  | Магазин в одном посте канала: каталог, остатки и кнопки «Купить» |
-| [**gifts-market-bot**](https://github.com/rnsnwk-afk/gifts-market-bot)  ✅ тесты | Маркет подарков Telegram с конструктором управляемых ботов |
-| [**ton-lease-bot**](https://github.com/rnsnwk-afk/ton-lease-bot)  ✅ тесты | Каталог аренды подарков, юзернеймов и номеров Telegram через внешний API |
+<details>
+<summary>Экраны Mini App</summary>
 
-### 🎁 NFT и подарки Telegram
+<a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-nick-bot/main/docs/screens.png" width="100%" alt="Bubble Nick в Telegram"></a>
 
-| Проект | Что делает |
-|---|---|
-| [**gifts-search-miniapp**](https://github.com/rnsnwk-afk/gifts-search-miniapp)  ✅ тесты | MAIN · GIFTS: Mini App для поиска коллекционных подарков Telegram |
-| [**nft-gift-tracker**](https://github.com/rnsnwk-afk/nft-gift-tracker)  | Трекер новых лотов коллекционных подарков Telegram через MTProto |
-| [**nft-profile-scanner**](https://github.com/rnsnwk-afk/nft-profile-scanner)  | Сканер NFT-подарков в профилях Telegram |
-| [**portals-flip-bot**](https://github.com/rnsnwk-afk/portals-flip-bot)  | Следит за новыми лотами NFT-подарков на Portals и присылает выгодные в личку |
+</details>
 
-### 📣 Каналы и сообщества
+<a id="bots"></a>
 
-| Проект | Что делает |
-|---|---|
-| [**channel-post-bot**](https://github.com/rnsnwk-afk/channel-post-bot)  | Постинг в канал: фото и 4 вопроса, бот оформляет и публикует пост |
-| [**discord-team-bot**](https://github.com/rnsnwk-afk/discord-team-bot) `Discord` ✅ тесты | Discord-бот для команды: автоматизация сервера и реферальная система в USDT |
-| [**plugin-poster-bot**](https://github.com/rnsnwk-afk/plugin-poster-bot)  | Оформляет посты о плагинах для канала прямо из файла плагина |
-| [**hood-viewer-bot**](https://github.com/rnsnwk-afk/hood-viewer-bot)  ✅ тесты | Кабинет зрителя Hood: награды, экономика и выплаты, работает с телефона через Termux |
-| [**payout-requests-bot**](https://github.com/rnsnwk-afk/payout-requests-bot)  ✅ тесты | Заявки на выплату: сумма и видео от исполнителя, решение админа в один клик |
-| [**hard-mute-business-bot**](https://github.com/rnsnwk-afk/hard-mute-business-bot)  | Мут собеседника в личке через Telegram Business: сообщения удаляются у обоих |
+## Чат-боты
 
-### 💰 Финансы и аналитика
+<a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="docs/readme/robot.svg" width="40" alt="" align="absmiddle"><strong>Bubble AI</strong></a><br>Модели OpenRouter, веб-поиск, фото и PDF.
 
-| Проект | Что делает |
-|---|---|
-| [**gram-wallet-bot**](https://github.com/rnsnwk-afk/gram-wallet-bot) `Rust` | Кошелёк GRAM и USDT (TON) в Telegram на Rust с Mini App |
-| [**drophawk-price-tracker**](https://github.com/rnsnwk-afk/drophawk-price-tracker)  | Бот-уведомления, когда цена крипты или NFT пересекает твой порог |
-| [**lzt-market-autotrader**](https://github.com/rnsnwk-afk/lzt-market-autotrader)  ✅ тесты | Исследователь рынка Lolzteam Market и торговый симулятор (DRY_RUN по умолчанию) |
+<a href="https://t.me/BubbleAiChatBot"><img src="docs/readme/demo-violet.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-### 📱 Приложения и сайты
+<details>
+<summary>Пример диалога</summary>
 
-| Проект | Что делает |
-|---|---|
-| [**raspisanie-app**](https://github.com/rnsnwk-afk/raspisanie-app) `Java · Android` | Расписание уроков: Android-приложение без Gradle, виджет iPhone и веб-админка |
-| [**portfolio-terminal-site**](https://github.com/rnsnwk-afk/portfolio-terminal-site) `Next.js` | Сайт-портфолио в стиле интерактивного терминала (Next.js) |
+<a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-ai-bot/main/docs/chat.png" width="380" alt="Bubble AI в Telegram"></a>
 
-## 🛠 Что умею
+</details>
 
-| | |
-|---|---|
-| 💳 **Оплата** | Telegram Stars, СБП, CryptoBot, подписки и продления |
-| 📱 **Mini App** | интерфейс внутри Telegram, авторизация по initData, плавные анимации |
-| 🛡 **Надёжность** | защита от гонок и двойных начислений, лимиты, очереди, автоперезапуск |
-| 🔌 **Интеграции** | облачные API (Timeweb), OpenRouter, Fragment, MTProto, TON и USDT, Discord |
-| 📦 **Не только боты** | кошелёк на Rust, Android-приложение без Gradle, сайт на Next.js |
-| 🧪 **Тесты** | 230+ unit-тестов, CI на GitHub Actions (Python 3.11–3.13), превью экранов в headless-браузере |
+<a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="docs/readme/pole.svg" width="40" alt="" align="absmiddle"><strong>Barber Book</strong></a><br>Мастера, услуги и свободное время.
 
-## 📬 Заказать бота
+<a href="https://t.me/BarberBookDemo7807bot"><img src="docs/readme/demo-rose.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
 
-Пишите в Telegram: **[@cunemu](https://t.me/cunemu)**. Обсудим задачу, сроки и стоимость.
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/barber-booking-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/barber-booking-bot/main/docs/chat.png" width="380" alt="Barber Book в Telegram"></a>
+
+</details>
+
+<a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="docs/readme/castle.svg" width="40" alt="" align="absmiddle"><strong>Guard</strong></a><br>Капча, фильтры сообщений и журнал событий.
+
+<a href="https://t.me/GroupGuardDemo1730bot"><img src="docs/readme/demo-blue.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
+
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/guard-antispam-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/guard-antispam-bot/main/docs/chat.png" width="380" alt="Guard в Telegram"></a>
+
+</details>
+
+<a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="docs/readme/key.svg" width="40" alt="" align="absmiddle"><strong>Bubble Pass</strong></a><br>Подписки и бессрочный доступ в Telegram.
+
+<a href="https://t.me/BubblePassBot"><img src="docs/readme/demo-gold.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
+
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/bubble-pass-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/bubble-pass-bot/main/docs/chat.png" width="380" alt="Bubble Pass в Telegram"></a>
+
+</details>
+
+<a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="docs/readme/bag.svg" width="40" alt="" align="absmiddle"><strong>Nova Store</strong></a><br>Корзина, оплата и автоматическая выдача.
+
+<a href="https://t.me/NovaStoreDemo4144bot"><img src="docs/readme/demo-violet.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
+
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/nova-store-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/nova-store-bot/main/docs/chat.png" width="380" alt="Nova Store в Telegram"></a>
+
+</details>
+
+<a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="docs/readme/star.svg" width="40" alt="" align="absmiddle"><strong>StarDrop</strong></a><br>Покупка звёзд через Fragment.
+
+<a href="https://t.me/StarDropDemo3770bot"><img src="docs/readme/demo-gold.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
+
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/stardrop-stars-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/stardrop-stars-bot/main/docs/chat.png" width="380" alt="StarDrop в Telegram"></a>
+
+</details>
+
+<a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="docs/readme/cup.svg" width="40" alt="" align="absmiddle"><strong>Username Arena</strong></a><br>Сетка турнира и голосование подписчиков.
+
+<a href="https://t.me/UsernameArena6653bot"><img src="docs/readme/demo-gold.svg" alt="Демо" width="105"></a> &nbsp; <a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="docs/readme/code.svg" alt="Код" width="92"></a>
+
+<details>
+<summary>Пример диалога</summary>
+
+<a href="https://github.com/rnsnwk-afk/username-arena-bot"><img src="https://raw.githubusercontent.com/rnsnwk-afk/username-arena-bot/main/docs/chat.png" width="380" alt="Username Arena в Telegram"></a>
+
+</details>
+
+<a id="web"></a>
+
+## Сайты и приложения
+
+<a href="https://github.com/rnsnwk-afk/rizz-market"><img src="https://raw.githubusercontent.com/rnsnwk-afk/rizz-market/main/docs/cover.gif" width="100%" alt="Rizz — форум и маркет"></a>
+
+<a href="https://github.com/rnsnwk-afk/rizz-market"><img src="docs/readme/cat.svg" width="40" alt="" align="absmiddle"><strong>Rizz Market</strong></a><br>Форум, сделки с гарантом, кошелёк и арбитраж.
+
+<a href="https://github.com/rnsnwk-afk/portfolio-terminal-site"><img src="docs/readme/terminal.svg" width="40" alt="" align="absmiddle"><strong>Portfolio Terminal</strong></a><br>Сайт на Next.js с интерфейсом терминала.
+
+<a href="https://github.com/rnsnwk-afk/raspisanie-app"><img src="docs/readme/calendar.svg" width="40" alt="" align="absmiddle"><strong>Расписание</strong></a><br>Android, виджет для iPhone и веб-панель.
+
+<a id="more"></a>
+
+<a id="commerce"></a>
+
+## Магазины и аренда
+
+<a href="https://github.com/rnsnwk-afk/fiz-shop-bot"><img src="docs/readme/cart.svg" width="40" alt="" align="absmiddle"><strong>Fiz Shop</strong></a><br>Покупки, баланс и реферальная программа.
+
+<a href="https://github.com/rnsnwk-afk/channel-shop-bot"><img src="docs/readme/shop.svg" width="40" alt="" align="absmiddle"><strong>Channel Shop</strong></a><br>Каталог и остатки товаров в Telegram-канале.
+
+<a href="https://github.com/rnsnwk-afk/gifts-market-bot"><img src="docs/readme/gift.svg" width="40" alt="" align="absmiddle"><strong>Gifts Market · Offer Bot</strong></a><br>Оформление оферов в Telegram Business.
+
+<a href="https://github.com/rnsnwk-afk/ton-lease-bot"><img src="docs/readme/clock.svg" width="40" alt="" align="absmiddle"><strong>TON Lease</strong></a><br>Каталог подарков, юзернеймов и номеров.
+
+<a id="gifts"></a>
+
+## Коллекционные подарки
+
+<a href="https://github.com/rnsnwk-afk/gifts-search-miniapp"><img src="docs/readme/search.svg" width="40" alt="" align="absmiddle"><strong>MAIN · GIFTS</strong></a><br>Коллекционные подарки в Mini App.
+
+<a href="https://github.com/rnsnwk-afk/nft-gift-tracker"><img src="docs/readme/bell.svg" width="40" alt="" align="absmiddle"><strong>NFT Gift Tracker</strong></a><br>Мониторинг коллекционных подарков Telegram.
+
+<a href="https://github.com/rnsnwk-afk/nft-profile-scanner"><img src="docs/readme/scan.svg" width="40" alt="" align="absmiddle"><strong>NFT Profile Scanner</strong></a><br>Поиск NFT в профилях Telegram.
+
+<a href="https://github.com/rnsnwk-afk/portals-flip-bot"><img src="docs/readme/portal.svg" width="40" alt="" align="absmiddle"><strong>Portals Flip Bot</strong></a><br>Уведомления о новых предложениях.
+
+<a id="teams"></a>
+
+## Каналы и команды
+
+<a href="https://github.com/rnsnwk-afk/hood-viewer-bot"><img src="docs/readme/chest.svg" width="40" alt="" align="absmiddle"><strong>Hood · Магазин наград</strong></a><br>Личный кабинет, баланс и выплаты.
+
+<a href="https://github.com/rnsnwk-afk/channel-post-bot"><img src="docs/readme/post.svg" width="40" alt="" align="absmiddle"><strong>Channel Post Bot</strong></a><br>Пост по фотографии и четырём ответам.
+
+<a href="https://github.com/rnsnwk-afk/plugin-poster-bot"><img src="docs/readme/plug.svg" width="40" alt="" align="absmiddle"><strong>Plugin Poster</strong></a><br>Подготовка постов по файлам плагинов.
+
+<a href="https://github.com/rnsnwk-afk/discord-team-bot"><img src="docs/readme/people.svg" width="40" alt="" align="absmiddle"><strong>Discord Team Bot</strong></a><br>Автоматизация Discord и реферальная программа.
+
+<a href="https://github.com/rnsnwk-afk/payout-requests-bot"><img src="docs/readme/check.svg" width="40" alt="" align="absmiddle"><strong>Payout Requests</strong></a><br>Проверка видеозаявок администратором.
+
+<a href="https://github.com/rnsnwk-afk/hard-mute-business-bot"><img src="docs/readme/mute.svg" width="40" alt="" align="absmiddle"><strong>Hard Mute Business</strong></a><br>Управление сообщениями в Telegram Business.
+
+<a id="finance"></a>
+
+## Кошельки и аналитика
+
+<a href="https://github.com/rnsnwk-afk/gram-wallet-bot"><img src="docs/readme/wallet.svg" width="40" alt="" align="absmiddle"><strong>GRAM Wallet Bot</strong></a><br>Telegram Mini App на Rust для сети TON.
+
+<a href="https://github.com/rnsnwk-afk/drophawk-price-tracker"><img src="docs/readme/chart.svg" width="40" alt="" align="absmiddle"><strong>DropHawk · Price Tracker</strong></a><br>Отслеживание цен криптовалют и NFT.
+
+<a href="https://github.com/rnsnwk-afk/lzt-market-autotrader"><img src="docs/readme/bars.svg" width="40" alt="" align="absmiddle"><strong>LZT AutoTrader AI</strong></a><br>Исследование рынка Lolzteam Market.
+
+## Стек и интеграции
+
+- **Боты и веб** — Python, aiogram 3, aiohttp, JavaScript, Next.js, Rust и SQLite.
+- **Оплата и подписки** — Telegram Stars, СБП, CryptoBot, Fragment, TON и USDT.
+- **Интеграции** — Timeweb Cloud, OpenRouter, MTProto, Discord и Android.
+- **Надёжность** — очереди, лимиты, защита от двойных начислений, модульные тесты и GitHub Actions.
+
+## Заказать бота
+
+Напишите [@cunemu](https://t.me/cunemu), для кого нужен бот и что в нём будут делать пользователи. Обсудим сроки и стоимость.
+
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
