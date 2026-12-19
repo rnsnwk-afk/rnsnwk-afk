@@ -30,7 +30,7 @@
 
 <a id="mini"></a>
 
-## Mini Apps
+## <a><img src="docs/readme/phone.svg" width="35" alt="" align="absmiddle"></a>Mini Apps
 
 <p align="center"><a href="https://github.com/rnsnwk-afk/bubble-vpn-bot"><img src="docs/readme/vpn.png" width="23%" alt="Bubble vpn"></a> <a href="https://github.com/rnsnwk-afk/bubble-drive-bot"><img src="docs/readme/drive.png" width="23%" alt="Bubble drive"></a> <a href="https://github.com/rnsnwk-afk/bubble-vps-bot"><img src="docs/readme/vps.png" width="23%" alt="Bubble vps"></a> <a href="https://github.com/rnsnwk-afk/bubble-nick-bot"><img src="docs/readme/nick.png" width="23%" alt="Bubble nick"></a></p>
 
@@ -82,7 +82,7 @@
 
 <a id="bots"></a>
 
-## Чат-боты
+## <a><img src="docs/readme/robot.svg" width="35" alt="" align="absmiddle"></a>Чат-боты
 
 <a href="https://github.com/rnsnwk-afk/bubble-ai-bot"><img src="docs/readme/robot.svg" width="40" alt="" align="absmiddle"><strong>Bubble AI</strong></a><br>Модели OpenRouter, веб-поиск, фото и PDF.
 
@@ -163,7 +163,7 @@
 
 <a id="web"></a>
 
-## Сайты и приложения
+## <a><img src="docs/readme/globe.svg" width="35" alt="" align="absmiddle"></a>Сайты и приложения
 
 <a href="https://github.com/rnsnwk-afk/rizz-market"><img src="https://raw.githubusercontent.com/rnsnwk-afk/rizz-market/main/docs/cover.gif" width="100%" alt="Rizz — форум и маркет"></a>
 
@@ -177,7 +177,7 @@
 
 <a id="commerce"></a>
 
-## Магазины и аренда
+## <a><img src="docs/readme/shop.svg" width="35" alt="" align="absmiddle"></a>Магазины и аренда
 
 <a href="https://github.com/rnsnwk-afk/fiz-shop-bot"><img src="docs/readme/cart.svg" width="40" alt="" align="absmiddle"><strong>Fiz Shop</strong></a><br>Покупки, баланс и реферальная программа.
 
@@ -189,7 +189,7 @@
 
 <a id="gifts"></a>
 
-## Коллекционные подарки
+## <a><img src="docs/readme/gift.svg" width="35" alt="" align="absmiddle"></a>Коллекционные подарки
 
 <a href="https://github.com/rnsnwk-afk/gifts-search-miniapp"><img src="docs/readme/search.svg" width="40" alt="" align="absmiddle"><strong>MAIN · GIFTS</strong></a><br>Коллекционные подарки в Mini App.
 
@@ -201,7 +201,7 @@
 
 <a id="teams"></a>
 
-## Каналы и команды
+## <a><img src="docs/readme/people.svg" width="35" alt="" align="absmiddle"></a>Каналы и команды
 
 <a href="https://github.com/rnsnwk-afk/hood-viewer-bot"><img src="docs/readme/chest.svg" width="40" alt="" align="absmiddle"><strong>Hood · Магазин наград</strong></a><br>Личный кабинет, баланс и выплаты.
 
@@ -217,7 +217,7 @@
 
 <a id="finance"></a>
 
-## Кошельки и аналитика
+## <a><img src="docs/readme/wallet.svg" width="35" alt="" align="absmiddle"></a>Кошельки и аналитика
 
 <a href="https://github.com/rnsnwk-afk/gram-wallet-bot"><img src="docs/readme/wallet.svg" width="40" alt="" align="absmiddle"><strong>GRAM Wallet Bot</strong></a><br>Telegram Mini App на Rust для сети TON.
 
@@ -225,14 +225,14 @@
 
 <a href="https://github.com/rnsnwk-afk/lzt-market-autotrader"><img src="docs/readme/bars.svg" width="40" alt="" align="absmiddle"><strong>LZT AutoTrader AI</strong></a><br>Исследование рынка Lolzteam Market.
 
-## Стек и интеграции
+## <a><img src="docs/readme/plug.svg" width="35" alt="" align="absmiddle"></a>Стек и интеграции
 
 - **Боты и веб** — Python, aiogram 3, aiohttp, JavaScript, Next.js, Rust и SQLite.
 - **Оплата и подписки** — Telegram Stars, СБП, CryptoBot, Fragment, TON и USDT.
 - **Интеграции** — Timeweb Cloud, OpenRouter, MTProto, Discord и Android.
 - **Надёжность** — очереди, лимиты, защита от двойных начислений, модульные тесты и GitHub Actions.
 
-## Заказать бота
+## <a><img src="docs/readme/chat.svg" width="35" alt="" align="absmiddle"></a>Заказать бота
 
 Напишите [@cunemu](https://t.me/cunemu), для кого нужен бот и что в нём будут делать пользователи. Обсудим сроки и стоимость.
 
