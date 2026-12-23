@@ -69,12 +69,23 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/rnsnwk-afk/tetris-game"><img src="docs/cards/A-g-tetris.webp" alt="Тетрис: с запасом фигур" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/arkanoid-game"><img src="docs/cards/A-g-arkanoid.webp" alt="Арканоид: уровни и бонусы" width="49%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/rnsnwk-afk/snake-game"><img src="docs/cards/A-g-snake.webp" alt="Змейка: свайп и рекорды" width="32%"></a>
   <a href="https://github.com/rnsnwk-afk/game-2048"><img src="docs/cards/A-g-2048.webp" alt="2048: отмена хода" width="32%"></a>
   <a href="https://github.com/rnsnwk-afk/minesweeper-game"><img src="docs/cards/A-g-mines.webp" alt="Сапёр: три уровня" width="32%"></a>
 </p>
 
-Играть: [Змейка](https://rnsnwk-afk.github.io/snake-game/) · [2048](https://rnsnwk-afk.github.io/game-2048/) · [Сапёр](https://rnsnwk-afk.github.io/minesweeper-game/)
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/word-game"><img src="docs/cards/A-g-word.webp" alt="Слово: угадайте за шесть попыток" width="32%"></a>
+  <a href="https://github.com/rnsnwk-afk/sudoku-game"><img src="docs/cards/A-g-sudoku.webp" alt="Судоку: с заметками" width="32%"></a>
+  <a href="https://github.com/rnsnwk-afk/maze-game"><img src="docs/cards/A-g-maze.webp" alt="Лабиринт: бесконечные уровни" width="32%"></a>
+</p>
+
+Играть: [Змейка](https://rnsnwk-afk.github.io/snake-game/) · [2048](https://rnsnwk-afk.github.io/game-2048/) · [Сапёр](https://rnsnwk-afk.github.io/minesweeper-game/) · [Тетрис](https://rnsnwk-afk.github.io/tetris-game/) · [Арканоид](https://rnsnwk-afk.github.io/arkanoid-game/) · [Слово](https://rnsnwk-afk.github.io/word-game/) · [Судоку](https://rnsnwk-afk.github.io/sudoku-game/) · [Лабиринт](https://rnsnwk-afk.github.io/maze-game/)
 
 <p align="center">
   <img src="docs/cards/A-serv.webp" alt="Подключаю Telegram Stars, СБП и CryptoBot, Mini Apps, панель админа, напоминания, сайты" width="100%">
