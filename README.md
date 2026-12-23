@@ -91,6 +91,30 @@
 Открыть: [Квадрат](https://rnsnwk-afk.github.io/qr-studio/) · [Поток](https://rnsnwk-afk.github.io/kanban-board/) · [Поля](https://rnsnwk-afk.github.io/markdown-notes/) · [Пигмент](https://rnsnwk-afk.github.io/palette-studio/) · [Перелив](https://rnsnwk-afk.github.io/gradient-studio/) · [Фокус](https://rnsnwk-afk.github.io/focus-timer/) · [Темп](https://rnsnwk-afk.github.io/typing-speed/) · [Полдень](https://rnsnwk-afk.github.io/world-clock/)
 
 <p align="center">
+  <img src="docs/cards/A-s-scripts.webp" alt="Скрипты" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/invoice-maker"><img src="docs/cards/A-p-invoice.webp" alt="Счета и акты в PDF из таблицы" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/price-watch"><img src="docs/cards/A-p-price.webp" alt="Слежение за ценами с уведомлением в Telegram" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/site-checker"><img src="docs/cards/A-p-check.webp" alt="Проверка сайта: битые ссылки и скорость" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/photo-batch"><img src="docs/cards/A-p-photo.webp" alt="Фото пачкой: размер, WebP, водяной знак" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/table-cleaner"><img src="docs/cards/A-p-table.webp" alt="Чистые таблицы: Excel и CSV без повторов" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/bank-report"><img src="docs/cards/A-p-bank.webp" alt="Отчёт по банковской выписке" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/backup-keeper"><img src="docs/cards/A-p-backup.webp" alt="Резервные копии с проверкой" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/file-tidy"><img src="docs/cards/A-p-tidy.webp" alt="Порядок в папке: дубли и раскладка" width="49%"></a>
+</p>
+
+<p align="center">
   <img src="docs/cards/A-s-games.webp" alt="Игры" width="100%">
 </p>
 
