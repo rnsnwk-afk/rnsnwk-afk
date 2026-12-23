@@ -45,6 +45,32 @@
 Открыть демо: [Bubble AI](https://t.me/BubbleAiChatBot) · [Barber Book](https://t.me/BarberBookDemo7807bot) · [Guard](https://t.me/GroupGuardDemo1730bot) · [Nova Store](https://t.me/NovaStoreDemo4144bot) · [Bubble Pass](https://t.me/BubblePassBot) · [StarDrop](https://t.me/StarDropDemo3770bot) · [Username Arena](https://t.me/UsernameArena6653bot)
 
 <p align="center">
+  <img src="docs/cards/A-s-hard.webp" alt="Большие игры" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/platformer-game"><img src="docs/cards/A-h-fox.webp" alt="Лисёнок: платформер в трёх мирах" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/racing-game"><img src="docs/cards/A-h-race.webp" alt="Закат: гонка от пляжа до снежного перевала" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/tower-defense-game"><img src="docs/cards/A-h-garden.webp" alt="Грядка: защита урожая от жуков" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/space-shooter-game"><img src="docs/cards/A-h-raid.webp" alt="Рейд: космический шутер с пятью боссами" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/pinball-game"><img src="docs/cards/A-h-comet.webp" alt="Комета: пинбол с настоящей физикой" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/billiards-game"><img src="docs/cards/A-h-cloth.webp" alt="Сукно: бильярд с объёмными шарами" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/chess-game"><img src="docs/cards/A-h-queen.webp" alt="Ферзь: шахматы с компьютером" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/page-404-game"><img src="docs/cards/A-h-zero.webp" alt="404: страница ошибки, в которую играют" width="49%"></a>
+</p>
+
+Играть: [Лисёнок](https://rnsnwk-afk.github.io/platformer-game/) · [Закат](https://rnsnwk-afk.github.io/racing-game/) · [Грядка](https://rnsnwk-afk.github.io/tower-defense-game/) · [Рейд](https://rnsnwk-afk.github.io/space-shooter-game/) · [Комета](https://rnsnwk-afk.github.io/pinball-game/) · [Сукно](https://rnsnwk-afk.github.io/billiards-game/) · [Ферзь](https://rnsnwk-afk.github.io/chess-game/) · [404](https://rnsnwk-afk.github.io/page-404-game/)
+
+<p align="center">
   <img src="docs/cards/A-s-visual.webp" alt="Графика и звук" width="100%">
 </p>
 
