@@ -72,7 +72,23 @@
   <a href="https://github.com/rnsnwk-afk/qr-studio"><img src="docs/cards/A-t-qr.webp" alt="Квадрат: генератор QR-кодов с проверкой и файлами для печати" width="100%"></a>
 </p>
 
-Открыть: [Квадрат](https://rnsnwk-afk.github.io/qr-studio/)
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/kanban-board"><img src="docs/cards/A-t-kanban.webp" alt="Поток: канбан-доска" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/markdown-notes"><img src="docs/cards/A-t-notes.webp" alt="Поля: заметки в Markdown" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/palette-studio"><img src="docs/cards/A-t-palette.webp" alt="Пигмент: генератор палитр" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/gradient-studio"><img src="docs/cards/A-t-gradient.webp" alt="Перелив: редактор градиентов" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/focus-timer"><img src="docs/cards/A-t-focus.webp" alt="Фокус: таймер помодоро" width="32%"></a>
+  <a href="https://github.com/rnsnwk-afk/typing-speed"><img src="docs/cards/A-t-typing.webp" alt="Темп: тест скорости печати" width="32%"></a>
+  <a href="https://github.com/rnsnwk-afk/world-clock"><img src="docs/cards/A-t-clock.webp" alt="Полдень: часы мира и созвоны" width="32%"></a>
+</p>
+
+Открыть: [Квадрат](https://rnsnwk-afk.github.io/qr-studio/) · [Поток](https://rnsnwk-afk.github.io/kanban-board/) · [Поля](https://rnsnwk-afk.github.io/markdown-notes/) · [Пигмент](https://rnsnwk-afk.github.io/palette-studio/) · [Перелив](https://rnsnwk-afk.github.io/gradient-studio/) · [Фокус](https://rnsnwk-afk.github.io/focus-timer/) · [Темп](https://rnsnwk-afk.github.io/typing-speed/) · [Полдень](https://rnsnwk-afk.github.io/world-clock/)
 
 <p align="center">
   <img src="docs/cards/A-s-games.webp" alt="Игры" width="100%">
