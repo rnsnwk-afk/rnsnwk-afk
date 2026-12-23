@@ -45,6 +45,32 @@
 Открыть демо: [Bubble AI](https://t.me/BubbleAiChatBot) · [Barber Book](https://t.me/BarberBookDemo7807bot) · [Guard](https://t.me/GroupGuardDemo1730bot) · [Nova Store](https://t.me/NovaStoreDemo4144bot) · [Bubble Pass](https://t.me/BubblePassBot) · [StarDrop](https://t.me/StarDropDemo3770bot) · [Username Arena](https://t.me/UsernameArena6653bot)
 
 <p align="center">
+  <img src="docs/cards/A-s-visual.webp" alt="Графика и звук" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/living-garden"><img src="docs/cards/A-v-tree.webp" alt="Сад: касаетесь земли, и вырастает дерево" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/planet-maker"><img src="docs/cards/A-v-planet.webp" alt="Орбита: планеты с кольцами, облаками и лунами" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/music-visualizer"><img src="docs/cards/A-v-phones.webp" alt="Пульс: картина двигается под вашу музыку" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/wallpaper-studio"><img src="docs/cards/A-v-wallpaper.webp" alt="Фон: обои точно под размер экрана" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/kaleidoscope-studio"><img src="docs/cards/A-v-mandala.webp" alt="Узор: калейдоскоп, который рисуете вы" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/drum-machine"><img src="docs/cards/A-v-drum.webp" alt="Бочка: драм-машина с пятью наборами звуков" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/fluid-paint"><img src="docs/cards/A-v-paint.webp" alt="Течение: жидкие краски, свет и мрамор" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/pixel-studio"><img src="docs/cards/A-v-pixel.webp" alt="Пикс: пиксельный редактор с анимацией" width="49%"></a>
+</p>
+
+Открыть: [Сад](https://rnsnwk-afk.github.io/living-garden/) · [Орбита](https://rnsnwk-afk.github.io/planet-maker/) · [Пульс](https://rnsnwk-afk.github.io/music-visualizer/) · [Фон](https://rnsnwk-afk.github.io/wallpaper-studio/) · [Узор](https://rnsnwk-afk.github.io/kaleidoscope-studio/) · [Бочка](https://rnsnwk-afk.github.io/drum-machine/) · [Течение](https://rnsnwk-afk.github.io/fluid-paint/) · [Пикс](https://rnsnwk-afk.github.io/pixel-studio/)
+
+<p align="center">
   <img src="docs/cards/A-s-daily.webp" alt="Боты на каждый день" width="100%">
 </p>
 
