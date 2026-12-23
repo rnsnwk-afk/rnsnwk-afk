@@ -65,6 +65,16 @@
 Открыть сайт: [Қайшы](https://rnsnwk-afk.github.io/qaishy-barbershop-site/) · [Crema](https://rnsnwk-afk.github.io/crema-coffee-site/) · [KURO](https://rnsnwk-afk.github.io/kuro-restaurant-site/) · [Maison](https://rnsnwk-afk.github.io/maison-bistro-site/)
 
 <p align="center">
+  <img src="docs/cards/A-s-tools.webp" alt="Инструменты" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/qr-studio"><img src="docs/cards/A-t-qr.webp" alt="Квадрат: генератор QR-кодов с проверкой и файлами для печати" width="100%"></a>
+</p>
+
+Открыть: [Квадрат](https://rnsnwk-afk.github.io/qr-studio/)
+
+<p align="center">
   <img src="docs/cards/A-s-games.webp" alt="Игры" width="100%">
 </p>
 
