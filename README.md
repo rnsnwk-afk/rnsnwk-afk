@@ -45,6 +45,32 @@
 Открыть демо: [Bubble AI](https://t.me/BubbleAiChatBot) · [Barber Book](https://t.me/BarberBookDemo7807bot) · [Guard](https://t.me/GroupGuardDemo1730bot) · [Nova Store](https://t.me/NovaStoreDemo4144bot) · [Bubble Pass](https://t.me/BubblePassBot) · [StarDrop](https://t.me/StarDropDemo3770bot) · [Username Arena](https://t.me/UsernameArena6653bot)
 
 <p align="center">
+  <img src="docs/cards/A-s-daily.webp" alt="Боты на каждый день" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/sticker-bot"><img src="docs/cards/A-d-sticker.webp" alt="Стикер из фото: вырезает фон и собирает набор" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/reminder-bot"><img src="docs/cards/A-d-reminder.webp" alt="Напоминалка: понимает «завтра в 9 позвонить маме»" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/expense-bot"><img src="docs/cards/A-d-expense.webp" alt="Расходы: траты обычным текстом и месяц картинкой" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/habit-bot"><img src="docs/cards/A-d-habit.webp" alt="Привычки: одно нажатие в день и итоги картинкой" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/quiz-bot"><img src="docs/cards/A-d-quiz.webp" alt="Викторина для чата: 185 вопросов и очки за скорость" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/time-capsule-bot"><img src="docs/cards/A-d-capsule.webp" alt="Капсула времени: письмо себе в будущее" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/anon-questions-bot"><img src="docs/cards/A-d-anon.webp" alt="Анонимные вопросы: ссылка в профиль и ответы картинкой" width="49%"></a>
+  <a href="https://github.com/rnsnwk-afk/shopping-list-bot"><img src="docs/cards/A-d-shopping.webp" alt="Список покупок: общий на двоих или на семью" width="49%"></a>
+</p>
+
+В каждом репозитории код, тесты и Docker. Чтобы запустить такого бота у себя, нужен только токен от BotFather.
+
+<p align="center">
   <img src="docs/cards/A-s-sites.webp" alt="Сайты" width="100%">
 </p>
 
